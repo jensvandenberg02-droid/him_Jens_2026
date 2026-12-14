@@ -1,0 +1,752 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jens Training//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Training
+X-WR-TIMEZONE:Europe/Brussels
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Brussels
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:tri-2026-12-15-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261215T121500
+DTEND;TZID=Europe/Brussels:20261215T125500
+SUMMARY:🏃 Loop Z2 40' + 6 strides
+DESCRIPTION:≈ 7 km. Rond de middag of na werk. Eerst kine opwarming. Che
+ ck ochtenddata: RHR\, HRV\, slaapscore. Zones loop Z2 144 tot 159 (plangr
+ ens 157)\, fiets weg Z2 135 tot 149\, gravel alarm 165.\n\nTijdstip is ee
+ n voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-16-swim@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261216T180000
+DTEND;TZID=Europe/Brussels:20261216T184500
+SUMMARY:🏊 Zwem CSS test
+DESCRIPTION:≈ 45': 400 m en 200 m max\, 10' rust tussen. CSS = 200 gedee
+ ld door (t400 min t200). Te druk: technisch Z2 2000 m.\n\nTijdstip is een
+  voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-17-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261217T121500
+DTEND;TZID=Europe/Brussels:20261217T125000
+SUMMARY:🏃 Loop Z2 35'
+DESCRIPTION:≈ 6 km op hartslag\, rond de middag of na werk. Zones loop Z
+ 2 144 tot 159 (plangrens 157)\, fiets weg Z2 135 tot 149\, gravel alarm 1
+ 65.\n\nTijdstip is een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-18-str@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261218T120000
+DTEND;TZID=Europe/Brussels:20261218T124500
+SUMMARY:🏋️ Kracht full body 45'
+DESCRIPTION:Telewerk. 2 sets\, RPE 6. Laatste werkdag\, vanaf morgen verlo
+ f.\n\nTijdstip is een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-19-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261219T090000
+DTEND;TZID=Europe/Brussels:20261219T101000
+SUMMARY:🏃 Lange loop Z2 70'
+DESCRIPTION:≈ 12\,5 km. Eerste verlofdag. Eerst kine opwarming. Zones lo
+ op Z2 144 tot 159 (plangrens 157)\, fiets weg Z2 135 tot 149\, gravel ala
+ rm 165.\n\nTijdstip is een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-20-bike@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261220T083000
+DTEND;TZID=Europe/Brussels:20261220T101500
+SUMMARY:🚴 Rit Z2 1u45 buiten
+DESCRIPTION:Gravel (alarm 165) of weg (alarm 149). Klaar vóór Gitte jari
+ g 14u30. Enkel trainer: max 1u15.\n\nTijdstip is een voorstel\, verschuif
+  gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-21-str@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261221T100000
+DTEND;TZID=Europe/Brussels:20261221T110000
+SUMMARY:🏋️ Kracht full body 60'
+DESCRIPTION:Thuisversie in Limburg (band\, matje\, rugzak). 3 sets\, RPE 6
+  tot 7. Split squat en deadlift licht (dag vóór lange loop).\n\nTijdsti
+ p is een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-22-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261222T080000
+DTEND;TZID=Europe/Brussels:20261222T092000
+SUMMARY:🏃 Lange loop Z2 80'
+DESCRIPTION:≈ 14 km. Klaar vóór veldrijden 11u. Eerst kine opwarming. 
+ Zones loop Z2 144 tot 159 (plangrens 157)\, fiets weg Z2 135 tot 149\, gr
+ avel alarm 165.\n\nTijdstip is een voorstel\, verschuif gerust binnen de 
+ dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-23-bike@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261223T140000
+DTEND;TZID=Europe/Brussels:20261223T153000
+SUMMARY:🚴 Rit Z2 1u30
+DESCRIPTION:Gravel (alarm 165) of trainer (alarm 149\, max 1u30). Eerst et
+ en\, namiddag.\n\nTijdstip is een voorstel\, verschuif gerust binnen de d
+ ag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-24-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261224T090000
+DTEND;TZID=Europe/Brussels:20261224T095300
+SUMMARY:🏃 Tempo 3×8'
+DESCRIPTION:4:28 tot 4:35 per km (HR 172 tot 180)\, 2' rustig. 12' warm up
+  + 3 strides\, 10' uitlopen ≈ 53'. Niet fit: Z2. Na 16u ben je weg.\n\n
+ Tijdstip is een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-27-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261227T100000
+DTEND;TZID=Europe/Brussels:20261227T104000
+SUMMARY:🏃 Loop Z2 40'
+DESCRIPTION:≈ 7 km. Alleen als je minstens 6u30 sliep en je slaapscore 6
+ 0 of hoger is. Anders rust of 30' wandelen. Zones loop Z2 144 tot 159 (pl
+ angrens 157)\, fiets weg Z2 135 tot 149\, gravel alarm 165.\n\nTijdstip i
+ s een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-28-bike@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261228T100000
+DTEND;TZID=Europe/Brussels:20261228T111500
+SUMMARY:🚴 FTP test trainer ≈ 1u15
+DESCRIPTION:20' warm up\, 3×1' vlot\, 5' rustig\, 5' vol\, 10' rustig\, 2
+ 0' zo hard je gelijkmatig volhoudt\, 10' uitfietsen. FTP = 95% van gem. v
+ ermogen (nu 206 W). Alleen goed uitgerust\, anders 29/12 of 30/12.\n\nTij
+ dstip is een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-29-str@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261229T090000
+DTEND;TZID=Europe/Brussels:20261229T094500
+SUMMARY:🏋️ Kracht deload 45'
+DESCRIPTION:Thuis: bovenlichaam en core\, benen licht (na de FTP test). 2 
+ sets op 60%\, RPE 5.\n\nTijdstip is een voorstel\, verschuif gerust binne
+ n de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-30-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261230T090000
+DTEND;TZID=Europe/Brussels:20261230T094000
+SUMMARY:🏃 Loop Z2 40'
+DESCRIPTION:≈ 7 km\, ochtend\, momentje voor jezelf op je verjaardag. Ki
+ ne opwarming. Zones loop Z2 144 tot 159 (plangrens 157)\, fiets weg Z2 13
+ 5 tot 149\, gravel alarm 165.\n\nTijdstip is een voorstel\, verschuif ger
+ ust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2026-12-31-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20261231T090000
+DTEND;TZID=Europe/Brussels:20261231T093500
+SUMMARY:🏃 Loop Z2 35' + 4 strides
+DESCRIPTION:Ochtend\, vóór nieuwjaarsavond. Zones loop Z2 144 tot 159 (p
+ langrens 157)\, fiets weg Z2 135 tot 149\, gravel alarm 165.\n\nTijdstip 
+ is een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-02-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270102T090000
+DTEND;TZID=Europe/Brussels:20270102T101500
+SUMMARY:🏃 Lange loop Z2 75'
+DESCRIPTION:≈ 13 km. Laatste loop van het verlof\, kine opwarming. Zones
+  loop Z2 144 tot 159 (plangrens 157)\, fiets weg Z2 135 tot 149\, gravel 
+ alarm 165.\n\nTijdstip is een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-04-str@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270104T174500
+DTEND;TZID=Europe/Brussels:20270104T183000
+SUMMARY:🏋️ Kracht full body 45'
+DESCRIPTION:2 tot 3 sets\, RPE 6. Home of sportoase.\n\nTijdstip is een vo
+ orstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-05-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270105T121500
+DTEND;TZID=Europe/Brussels:20270105T125500
+SUMMARY:🏃 Loop Z2 40' + 6 strides
+DESCRIPTION:≈ 7 km. Eerst kine opwarming.\n\nTijdstip is een voorstel\, 
+ verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-06-swim@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270106T180000
+DTEND;TZID=Europe/Brussels:20270106T184000
+SUMMARY:🏊 Zwem Z2 technisch 40'
+DESCRIPTION:≈ 1900 m.\n\nTijdstip is een voorstel\, verschuif gerust bin
+ nen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-07-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270107T121500
+DTEND;TZID=Europe/Brussels:20270107T130500
+SUMMARY:🏃 Maandtest drempel
+DESCRIPTION:12' warm up\, 30' zo hard je gelijkmatig volhoudt\, 8' uitlope
+ n. Gem. HR van de laatste 20' = je LTHR. Zones worden na deze test bijgew
+ erkt.\n\nTijdstip is een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-08-str@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270108T174500
+DTEND;TZID=Europe/Brussels:20270108T183000
+SUMMARY:🏋️ Kracht 45' licht voor de benen
+DESCRIPTION:Dag na de test.\n\nTijdstip is een voorstel\, verschuif gerust
+  binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-09-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270109T090000
+DTEND;TZID=Europe/Brussels:20270109T101000
+SUMMARY:🏃 Lange loop Z2 70'
+DESCRIPTION:≈ 12 km\, ochtend.\n\nTijdstip is een voorstel\, verschuif g
+ erust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-10-bike@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270110T090000
+DTEND;TZID=Europe/Brussels:20270110T103000
+SUMMARY:🚴 Rit Z2 1u30
+DESCRIPTION:Gravel of weg. Gravel HR alarm 165\, weg 149. Op tijd\, niet o
+ p afstand.\n\nTijdstip is een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-11-str@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270111T174500
+DTEND;TZID=Europe/Brussels:20270111T183500
+SUMMARY:🏋️ Kracht 50'
+DESCRIPTION:3 sets\, RPE 6 tot 7.\n\nTijdstip is een voorstel\, verschuif 
+ gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-12-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270112T121500
+DTEND;TZID=Europe/Brussels:20270112T130000
+SUMMARY:🏃 Loop Z2 45' + 6 strides
+DESCRIPTION:≈ 8 km.\n\nTijdstip is een voorstel\, verschuif gerust binne
+ n de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-13-swim@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270113T180000
+DTEND;TZID=Europe/Brussels:20270113T184000
+SUMMARY:🏊 Zwem Z2 technisch 40'
+DESCRIPTION:≈ 2000 m.\n\nTijdstip is een voorstel\, verschuif gerust bin
+ nen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-14-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270114T121500
+DTEND;TZID=Europe/Brussels:20270114T125500
+SUMMARY:🏃 Loop Z2 40' + 4 strides bergop
+DESCRIPTION:≈ 7 km. Geen kwaliteit.\n\nTijdstip is een voorstel\, versch
+ uif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-15-str@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270115T174500
+DTEND;TZID=Europe/Brussels:20270115T183500
+SUMMARY:🏋️ Kracht 50'
+DESCRIPTION:3 sets\, RPE 6 tot 7.\n\nTijdstip is een voorstel\, verschuif 
+ gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-16-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270116T090000
+DTEND;TZID=Europe/Brussels:20270116T102000
+SUMMARY:🏃 Lange loop Z2 80'
+DESCRIPTION:≈ 14 km.\n\nTijdstip is een voorstel\, verschuif gerust binn
+ en de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-17-bike@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270117T090000
+DTEND;TZID=Europe/Brussels:20270117T104500
+SUMMARY:🚴 Rit Z2 1u45
+DESCRIPTION:Eten en drinken meenemen (60 g koolhydraten per uur testen).\n
+ \nTijdstip is een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-18-str@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270118T174500
+DTEND;TZID=Europe/Brussels:20270118T183500
+SUMMARY:🏋️ Kracht 50'
+DESCRIPTION:3 sets\, RPE 6 tot 7.\n\nTijdstip is een voorstel\, verschuif 
+ gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-19-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270119T121500
+DTEND;TZID=Europe/Brussels:20270119T130000
+SUMMARY:🏃 Loop Z2 45' + 6 strides
+DESCRIPTION:≈ 8 km.\n\nTijdstip is een voorstel\, verschuif gerust binne
+ n de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-20-swim@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270120T180000
+DTEND;TZID=Europe/Brussels:20270120T184500
+SUMMARY:🏊 Zwem Z2 45'
+DESCRIPTION:≈ 2200 m.\n\nTijdstip is een voorstel\, verschuif gerust bin
+ nen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-21-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270121T121500
+DTEND;TZID=Europe/Brussels:20270121T131100
+SUMMARY:🏃 Tempo 2×12'
+DESCRIPTION:4:28 tot 4:35 per km\, 3' rustig tussen\, 12' warm up en 10' u
+ itlopen (≈ 9\,6 km). HR 172 tot 180.\n\nTijdstip is een voorstel\, vers
+ chuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-22-str@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270122T174500
+DTEND;TZID=Europe/Brussels:20270122T183500
+SUMMARY:🏋️ Kracht 50'
+DESCRIPTION:Benen minder zwaar als de tempo moeilijk was.\n\nTijdstip is e
+ en voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-23-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270123T090000
+DTEND;TZID=Europe/Brussels:20270123T103000
+SUMMARY:🏃 Lange loop Z2 90'
+DESCRIPTION:≈ 16 km. Eerste keer met 90'.\n\nTijdstip is een voorstel\, 
+ verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-24-bike@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270124T090000
+DTEND;TZID=Europe/Brussels:20270124T110000
+SUMMARY:🚴 Rit Z2 2u00
+DESCRIPTION:Voor het eerst twee uur.\n\nTijdstip is een voorstel\, verschu
+ if gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-25-str@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270125T174500
+DTEND;TZID=Europe/Brussels:20270125T183000
+SUMMARY:🏋️ Kracht 45'
+DESCRIPTION:2 sets\, RPE 5 tot 6. Herstelweek.\n\nTijdstip is een voorstel
+ \, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-26-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270126T121500
+DTEND;TZID=Europe/Brussels:20270126T125500
+SUMMARY:🏃 Loop Z2 40' + 4 strides
+DESCRIPTION:≈ 7 km.\n\nTijdstip is een voorstel\, verschuif gerust binne
+ n de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-27-swim@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270127T180000
+DTEND;TZID=Europe/Brussels:20270127T184000
+SUMMARY:🏊 Zwem Z2 technisch 40'
+DESCRIPTION:≈ 1900 m.\n\nTijdstip is een voorstel\, verschuif gerust bin
+ nen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-28-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270128T121500
+DTEND;TZID=Europe/Brussels:20270128T125000
+SUMMARY:🏃 Loop Z2 35'
+DESCRIPTION:≈ 6 km.\n\nTijdstip is een voorstel\, verschuif gerust binne
+ n de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-29-str@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270129T174500
+DTEND;TZID=Europe/Brussels:20270129T182500
+SUMMARY:🏋️ Kracht 40' (korte versie)
+DESCRIPTION:Tijdstip is een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-30-run@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270130T090000
+DTEND;TZID=Europe/Brussels:20270130T100000
+SUMMARY:🏃 Loop Z2 60'
+DESCRIPTION:≈ 10\,5 km.\n\nTijdstip is een voorstel\, verschuif gerust b
+ innen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-01-31-bike@jensvandenberg
+DTSTAMP:20261214T130000Z
+DTSTART;TZID=Europe/Brussels:20270131T090000
+DTEND;TZID=Europe/Brussels:20270131T101500
+SUMMARY:🚴 Rit Z2 1u15 rustig
+DESCRIPTION:Volgende week start het HM blok en de maandtest.\n\nTijdstip i
+ s een voorstel\, verschuif gerust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
