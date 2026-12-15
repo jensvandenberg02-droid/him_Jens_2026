@@ -2185,18 +2185,18 @@ footer {
     <div class="recovery-grid">
         <div class="rec-stat">
           <div class="rec-lbl">🎯 Training Readiness</div>
-          <div class="rec-val" style="color:var(--accent)">8/100</div>
-          <div class="rec-sub">POOR</div>
+          <div class="rec-val" style="color:var(--accent)">—</div>
+          <div class="rec-sub">—</div>
         </div>
         <div class="rec-stat">
           <div class="rec-lbl">💤 Slaap</div>
-          <div class="rec-val" style="color:var(--green)">8.1u</div>
-          <div class="rec-sub">66/100 score</div>
+          <div class="rec-val" style="color:var(--accent)">—</div>
+          <div class="rec-sub">geen score</div>
         </div>
         <div class="rec-stat">
           <div class="rec-lbl">💓 HRV</div>
-          <div class="rec-val">95ms</div>
-          <div class="rec-sub">BALANCED</div>
+          <div class="rec-val">—</div>
+          <div class="rec-sub">—</div>
         </div>
         <div class="rec-stat">
           <div class="rec-lbl">❤️ Rust HS</div>
@@ -2205,53 +2205,28 @@ footer {
         </div>
         <div class="rec-stat">
           <div class="rec-lbl">🔋 Body Battery</div>
-          <div class="rec-val" style="color:var(--yellow)">31/100</div>
+          <div class="rec-val" style="color:var(--green)">77/100</div>
           <div class="rec-sub">huidig niveau</div>
         </div>
         <div class="rec-stat">
           <div class="rec-lbl">😌 Stress (rust %)</div>
           <div class="rec-val">—</div>
-          <div class="rec-sub">gem. 27</div>
+          <div class="rec-sub">gem. 16</div>
         </div>
         <div class="rec-stat">
           <div class="rec-lbl">👟 Stappen</div>
-          <div class="rec-val">4698</div>
+          <div class="rec-val">29</div>
           <div class="rec-sub">gisteren</div>
         </div>
       </div>
-      <div class="rec-feedback">💬 POOR_RT_HIGH_SS_GOOD_OR_MOD</div>
   </div>
 
   <!-- ── PRESTATIE & TRAININGSSTATUS (GARMIN) ── -->
   <div class="recovery-card">
     <div class="recovery-label">📊 Trainingsstatus & Race Predictor · Forerunner 965</div>
-    <div class="perf-status-row">
-        <div class="perf-status-badge" style="color:var(--green);border-color:var(--green)">
-          📈 Productief
-        </div>
-        <div class="perf-status-sub">ANAEROBIC_FOCUS</div>
-      </div>
-      <div class="recovery-grid recovery-grid-4">
-        <div class="rec-stat">
-          <div class="rec-lbl">🏃 5K</div>
-          <div class="rec-val" style="font-size:1.2rem">—</div>
-          <div class="rec-sub">Garmin predictor</div>
-        </div>
-        <div class="rec-stat">
-          <div class="rec-lbl">🏃 10K</div>
-          <div class="rec-val" style="font-size:1.2rem">—</div>
-          <div class="rec-sub">Garmin predictor</div>
-        </div>
-        <div class="rec-stat">
-          <div class="rec-lbl">🏃 Halve marathon</div>
-          <div class="rec-val" style="font-size:1.2rem">—</div>
-          <div class="rec-sub">Garmin predictor</div>
-        </div>
-        <div class="rec-stat">
-          <div class="rec-lbl">🏃 Marathon</div>
-          <div class="rec-val" style="font-size:1.2rem">—</div>
-          <div class="rec-sub">Garmin predictor</div>
-        </div>
+    <div class="recovery-unavailable">
+        ⚠️ Garmin trainingsstatus niet beschikbaar — komt beschikbaar zodra er genoeg
+        trainingsdata is opgebouwd op je Forerunner 965 en Edge 840.
       </div>
   </div>
 
@@ -2317,7 +2292,7 @@ footer {
 <section class="section" id="activiteiten">
   <div class="sec-label">Strava · automatisch bijgewerkt</div>
   <h2 class="sec-title">Recente <span>Activiteiten</span></h2>
-  <p style="font-size:.82rem;color:var(--muted);margin-bottom:2rem">Automatisch bijgewerkt · Laatste sync: 14 December 2026 om 20:35</p>
+  <p style="font-size:.82rem;color:var(--muted);margin-bottom:2rem">Automatisch bijgewerkt · Laatste sync: 15 December 2026 om 04:08</p>
 
   <div id="activities-by-week-container">
     
@@ -2802,7 +2777,6 @@ const STRAVA_DATA = {
 // Geschiedenis van kernwaarden over tijd — wordt bij elke sync door update_site.py
 // uitgebreid met één nieuw datapunt (max 1 per dag). Voedt de dashboard-grafiek.
 const FITNESS_HISTORY = [
-  { date: '2026-10-16', ftp: 165, vo2: 58, rhr: 55, weight: 71 },
   { date: '2026-10-17', ftp: 165, vo2: 58, rhr: 55, weight: 71 },
   { date: '2026-10-18', ftp: 165, vo2: 58, rhr: 47, weight: 71 },
   { date: '2026-10-19', ftp: 165, vo2: 58, rhr: 56, weight: 71 },
@@ -2861,7 +2835,8 @@ const FITNESS_HISTORY = [
   { date: '2026-12-11', ftp: 165, vo2: 59, rhr: 47, weight: 71 },
   { date: '2026-12-12', ftp: 165, vo2: 59, rhr: 46, weight: 71 },
   { date: '2026-12-13', ftp: 165, vo2: 57.4, rhr: 46, weight: 71 },
-  { date: '2026-12-14', ftp: 165, vo2: 61, rhr: 49, weight: 71 }
+  { date: '2026-12-14', ftp: 165, vo2: 61, rhr: 49, weight: 71 },
+  { date: '2026-12-15', ftp: 165, vo2: 61, rhr: 49, weight: 71 }
 ];
 
 function paceToSecs(p) {
