@@ -252,6 +252,24 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:tri-2026-12-31-run@jensvandenberg
+DTSTAMP:20261226T172100Z
+DTSTART;TZID=Europe/Brussels:20261231T090000
+DTEND;TZID=Europe/Brussels:20261231T093000
+SUMMARY:🏃 Loop Z2 30' heel rustig
+DESCRIPTION:≈ 5 km\, HR onder 150\, geen strides. Alleen als de loop van 
+ 30/12 goed voelde\, anders rust. Zones loop Z2 143 tot 157\, doel HR 149 t
+ ot 153. Eerste 10' onder HR 145.\n\nTijdstip is een voorstel\, verschuif g
+ erust binnen de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tri-2027-01-02-run@jensvandenberg
 DTSTAMP:20261226T172100Z
 DTSTART;TZID=Europe/Brussels:20270102T090000
