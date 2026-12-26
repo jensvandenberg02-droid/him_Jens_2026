@@ -221,9 +221,9 @@ DTSTAMP:20261226T172100Z
 DTSTART;TZID=Europe/Brussels:20261229T090000
 DTEND;TZID=Europe/Brussels:20261229T094500
 SUMMARY:🏋️ Kracht deload 45'
-DESCRIPTION:Thuis\, bovenlichaam en core\, benen licht (2 sets RPE 5). Star
- t familieweekend.\n\nTijdstip is een voorstel\, verschuif gerust binnen de
-  dag.
+DESCRIPTION:Waar je ook bent: bodyweight of met elastiek\, bovenlichaam en 
+ core\, benen licht (2 sets RPE 5). Start familieweekend.\n\nTijdstip is ee
+ n voorstel\, verschuif gerust binnen de dag.
 CATEGORIES:Training
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -238,28 +238,11 @@ DTSTAMP:20261226T172100Z
 DTSTART;TZID=Europe/Brussels:20261230T090000
 DTEND;TZID=Europe/Brussels:20261230T094000
 SUMMARY:🏃 Loop Z2 40' + 6 strides
-DESCRIPTION:≈ 7 km\, verjaardag. Zones loop Z2 143 tot 157\, doel HR 149 
- tot 153. Eerste 10' onder HR 145. Daarna 6 strides (20 sec vlot\, 40 sec r
- ustig). Kine opwarming + 2×10 pogo sprongetjes vooraf.\n\nTijdstip is een
-  voorstel\, verschuif gerust binnen de dag.
-CATEGORIES:Training
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Training over 30 minuten
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:tri-2026-12-31-bike@jensvandenberg
-DTSTAMP:20261226T172100Z
-DTSTART;TZID=Europe/Brussels:20261231T090000
-DTEND;TZID=Europe/Brussels:20261231T100000
-SUMMARY:🚴 VO2max trainer 1u
-DESCRIPTION:15' warm up\, 5×3' op 112 tot 120% van je nieuwe FTP met 3' ru
- stig tussen\, 10' uitfietsen. Alleen als HRV balanced\, RHR 50 of lager\, 
- slaap 6u30 of meer met score 60 of hoger. Anders Z2 45'.\n\nTijdstip is ee
- n voorstel\, verschuif gerust binnen de dag.
+DESCRIPTION:≈ 7 km\, verjaardag. Lukt het niet op het uitje: laat vallen.
+  Zones loop Z2 143 tot 157\, doel HR 149 tot 153. Eerste 10' onder HR 145.
+  Daarna 6 strides (20 sec vlot\, 40 sec rustig). Kine opwarming + 2×10 po
+ go sprongetjes vooraf.\n\nTijdstip is een voorstel\, verschuif gerust binn
+ en de dag.
 CATEGORIES:Training
 TRANSP:TRANSPARENT
 BEGIN:VALARM
