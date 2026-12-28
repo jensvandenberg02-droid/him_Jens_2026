@@ -198,24 +198,6 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tri-2026-12-29-str@jensvandenberg
-DTSTAMP:20261226T172100Z
-DTSTART;TZID=Europe/Brussels:20261229T090000
-DTEND;TZID=Europe/Brussels:20261229T094500
-SUMMARY:🏋️ Kracht deload 45'
-DESCRIPTION:Waar je ook bent: bodyweight of met elastiek\, bovenlichaam en 
- core\, geen beenoefeningen (je benen dragen nog de rit van 28/12). Start f
- amilieweekend.\n\nTijdstip is een voorstel\, verschuif gerust binnen de da
- g.
-CATEGORIES:Training
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Training over 30 minuten
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tri-2026-12-30-run@jensvandenberg
 DTSTAMP:20261226T172100Z
 DTSTART;TZID=Europe/Brussels:20261230T090000
