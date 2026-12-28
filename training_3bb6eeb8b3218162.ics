@@ -198,32 +198,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tri-2026-12-28-bike@jensvandenberg
-DTSTAMP:20261226T172100Z
-DTSTART;TZID=Europe/Brussels:20261228T100000
-DTEND;TZID=Europe/Brussels:20261228T111500
-SUMMARY:🚴 FTP test trainer ≈ 1u15
-DESCRIPTION:20' warm up\, 3×1' vlot\, 5' rustig\, 5' vol\, 10' rustig\, 20
- ' zo hard je gelijkmatig volhoudt\, 10' uitfietsen. FTP = 95% van gem. ver
- mogen (nu 206 W). Alleen als RHR 50 of lager en HRV balanced.\n\nTijdstip 
- is een voorstel\, verschuif gerust binnen de dag.
-CATEGORIES:Training
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Training over 30 minuten
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tri-2026-12-29-str@jensvandenberg
 DTSTAMP:20261226T172100Z
 DTSTART;TZID=Europe/Brussels:20261229T090000
 DTEND;TZID=Europe/Brussels:20261229T094500
 SUMMARY:🏋️ Kracht deload 45'
 DESCRIPTION:Waar je ook bent: bodyweight of met elastiek\, bovenlichaam en 
- core\, benen licht (2 sets RPE 5). Start familieweekend.\n\nTijdstip is ee
- n voorstel\, verschuif gerust binnen de dag.
+ core\, geen beenoefeningen (je benen dragen nog de rit van 28/12). Start f
+ amilieweekend.\n\nTijdstip is een voorstel\, verschuif gerust binnen de da
+ g.
 CATEGORIES:Training
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -238,11 +221,11 @@ DTSTAMP:20261226T172100Z
 DTSTART;TZID=Europe/Brussels:20261230T090000
 DTEND;TZID=Europe/Brussels:20261230T094000
 SUMMARY:🏃 Loop Z2 40' + 6 strides
-DESCRIPTION:≈ 7 km\, verjaardag. Lukt het niet op het uitje: laat vallen.
-  Zones loop Z2 143 tot 157\, doel HR 149 tot 153. Eerste 10' onder HR 145.
-  Daarna 6 strides (20 sec vlot\, 40 sec rustig). Kine opwarming + 2×10 po
- go sprongetjes vooraf.\n\nTijdstip is een voorstel\, verschuif gerust binn
- en de dag.
+DESCRIPTION:≈ 7 km\, verjaardag. Strides alleen als je benen licht voelen
+ . Lukt het niet op het uitje: laat vallen. Zones loop Z2 143 tot 157\, doe
+ l HR 149 tot 153. Eerste 10' onder HR 145. Daarna 6 strides (20 sec vlot\,
+  40 sec rustig). Kine opwarming + 2×10 pogo sprongetjes vooraf.\n\nTijdst
+ ip is een voorstel\, verschuif gerust binnen de dag.
 CATEGORIES:Training
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -258,9 +241,9 @@ DTSTART;TZID=Europe/Brussels:20261231T090000
 DTEND;TZID=Europe/Brussels:20261231T093000
 SUMMARY:🏃 Loop Z2 30' heel rustig
 DESCRIPTION:≈ 5 km\, HR onder 150\, geen strides. Alleen als de loop van 
- 30/12 goed voelde\, anders rust. Zones loop Z2 143 tot 157\, doel HR 149 t
- ot 153. Eerste 10' onder HR 145.\n\nTijdstip is een voorstel\, verschuif g
- erust binnen de dag.
+ 30/12 goed voelde en je HRV die ochtend 76 of hoger is\, anders rust. Zone
+ s loop Z2 143 tot 157\, doel HR 149 tot 153. Eerste 10' onder HR 145.\n\nT
+ ijdstip is een voorstel\, verschuif gerust binnen de dag.
 CATEGORIES:Training
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -275,9 +258,10 @@ DTSTAMP:20261226T172100Z
 DTSTART;TZID=Europe/Brussels:20270102T090000
 DTEND;TZID=Europe/Brussels:20270102T101500
 SUMMARY:🏃 Lange loop Z2 75'
-DESCRIPTION:≈ 13 km. Kine opwarming. Zones loop Z2 143 tot 157\, doel HR 
- 149 tot 153. Eerste 10' onder HR 145.\n\nTijdstip is een voorstel\, versch
- uif gerust binnen de dag.
+DESCRIPTION:≈ 13 km. Kine opwarming. Is je HRV nog onder 76 of voelen je 
+ benen zwaar: 60'. Zones loop Z2 143 tot 157\, doel HR 149 tot 153. Eerste 
+ 10' onder HR 145.\n\nTijdstip is een voorstel\, verschuif gerust binnen de
+  dag.
 CATEGORIES:Training
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -510,9 +494,10 @@ DTSTAMP:20261226T172100Z
 DTSTART;TZID=Europe/Brussels:20270117T090000
 DTEND;TZID=Europe/Brussels:20270117T101500
 SUMMARY:🚴 VO2max trainer 1u15
-DESCRIPTION:15' warm up\, 5×3' op 112 tot 120% FTP met 3' rustig tussen\, 
- 10' uitfietsen. Alleen als HRV balanced en RHR 50 of lager. Chiro om 12u15
- .\n\nTijdstip is een voorstel\, verschuif gerust binnen de dag.
+DESCRIPTION:15' warm up\, 5×3' op 230 tot 245 W (112 tot 120% van 206 W) m
+ et 3' rustig tussen\, 10' uitfietsen. Voel je het vermogen niet: RPE 8 tot
+  9. Alleen als HRV balanced en RHR 50 of lager. Chiro om 12u15.\n\nTijdsti
+ p is een voorstel\, verschuif gerust binnen de dag.
 CATEGORIES:Training
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -963,9 +948,9 @@ DTSTAMP:20261226T172100Z
 DTSTART;TZID=Europe/Brussels:20270221T090000
 DTEND;TZID=Europe/Brussels:20270221T101500
 SUMMARY:🚴 VO2max trainer 1u15
-DESCRIPTION:15' warm up\, 4×4' op 108 tot 115% FTP met 3' rustig tussen\, 
- 10' uitfietsen. Alleen als HRV balanced en RHR 50 of lager.\n\nTijdstip is
-  een voorstel\, verschuif gerust binnen de dag.
+DESCRIPTION:15' warm up\, 4×4' op 222 tot 237 W (108 tot 115% van 206 W) m
+ et 3' rustig tussen\, 10' uitfietsen. Alleen als HRV balanced en RHR 50 of
+  lager.\n\nTijdstip is een voorstel\, verschuif gerust binnen de dag.
 CATEGORIES:Training
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1067,6 +1052,24 @@ SUMMARY:🏃 Lange loop Z2 90'
 DESCRIPTION:≈ 16 km. Zones loop Z2 143 tot 157\, doel HR 149 tot 153. Eer
  ste 10' onder HR 145.\n\nTijdstip is een voorstel\, verschuif gerust binne
  n de dag.
+CATEGORIES:Training
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Training over 30 minuten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tri-2027-03-07-bike@jensvandenberg
+DTSTAMP:20261226T172100Z
+DTSTART;TZID=Europe/Brussels:20270307T090000
+DTEND;TZID=Europe/Brussels:20270307T101500
+SUMMARY:🚴 FTP test trainer ≈ 1u15
+DESCRIPTION:20' warm up\, 3×1' vlot\, 5' rustig\, 5' vol\, 10' rustig\, 20
+ ' zo hard je gelijkmatig volhoudt\, 10' uitfietsen. FTP = 95% van gem. ver
+ mogen (nu 206 W). Alleen goed uitgerust.\n\nTijdstip is een voorstel\, ver
+ schuif gerust binnen de dag.
 CATEGORIES:Training
 TRANSP:TRANSPARENT
 BEGIN:VALARM
