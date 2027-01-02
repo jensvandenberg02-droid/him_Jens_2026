@@ -235,15 +235,15 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tri-2027-01-02-run@jensvandenberg
+UID:tri-2027-01-02-bike@jensvandenberg
 DTSTAMP:20261226T172100Z
-DTSTART;TZID=Europe/Brussels:20270102T090000
-DTEND;TZID=Europe/Brussels:20270102T101500
-SUMMARY:🏃 Lange loop Z2 75'
-DESCRIPTION:≈ 13 km. Kine opwarming. Is je HRV nog onder 76 of voelen je 
- benen zwaar: 60'. Zones loop Z2 143 tot 157\, doel HR 149 tot 153. Eerste 
- 10' onder HR 145.\n\nTijdstip is een voorstel\, verschuif gerust binnen de
-  dag.
+DTSTART;TZID=Europe/Brussels:20270102T103000
+DTEND;TZID=Europe/Brussels:20270102T114500
+SUMMARY:🚴 Rollen Z2 1u15
+DESCRIPTION:Loopschoenen vergeten\, dus de lange loop wordt een rustige rol
+ sessie in As. Alarm HR 149\, zone 135 tot 149\, constante trapfrequentie 8
+ 5 tot 95\, geen intervallen. Eten en drinken klaar zetten. Niet inhalen op
+  de loop.\n\nTijdstip is een voorstel\, verschuif gerust binnen de dag.
 CATEGORIES:Training
 TRANSP:TRANSPARENT
 BEGIN:VALARM
